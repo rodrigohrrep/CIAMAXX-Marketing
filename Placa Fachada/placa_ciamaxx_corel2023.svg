@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="200cm" height="122cm" viewBox="0 0 2000 1220" xmlns="http://www.w3.org/2000/svg">
+
+<!-- Background -->
+<rect x="0" y="0" width="2000" height="1220" fill="black"/>
+
+<!-- Placeholder for logo area -->
+<rect x="20" y="125" width="1202" height="970" fill="none" stroke="white" stroke-width="3"/>
+<text x="50" y="100" fill="white" font-size="40">LOGO (1202 x 970 cm)</text>
+
+<!-- Instagram -->
+<text x="1500" y="1050" fill="white" font-size="40">@CiamaxxTintas</text>
+
+<!-- WhatsApp -->
+<text x="1500" y="1120" fill="white" font-size="40">64 99999-9999</text>
+
+</svg>
